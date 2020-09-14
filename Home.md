@@ -25,7 +25,9 @@ within R, type the following series of commands:
 `install.packages(c("devtools", "dplyr", "tidyr", "readr", "testthat", "assertthat", "roxygen2"))`
 `devtools::install_github("krlmlr/mockr")`
 
-now, quit R by typing:
+During the install, you may be requested to specify a CRAN directory.  Any one should work (try one of the US ones)
+
+after you've installed all the dependent R packages, quit R by typing:
 
 `q()`
 
@@ -42,12 +44,16 @@ Note that you will need to substitute your computing ID and desired directory na
 Exemplar screengrabs highlighting where the files need to be changed in order to work, (including changing permissions) may be found in the screengrabs directory.
 
 
-4) Now that you have appropriately set 
+4) Now that you have appropriately set your file paths as specified above, run the makescript from your terminal window:
+
+`./makescript.sh`
+
+
+If everything works correctly, this should take up to 40 minutes to compile the GCAM core model, and generate the input files.
 
 
 
-
-5)  Finally, you will also need to update the classpaths in your bashrc file with your computing ID and gcam install location so that java will work.
+5)  Before finally running GCAM, you will need to update the classpaths in your bashrc file with your computing ID and gcam install location so that java will work.
 Open the bashrc file from the terminal as follows:
 
 `vi ~/.bashrc`
