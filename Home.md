@@ -11,11 +11,10 @@ After downloading both zipfiles and this directory, place both zip files in the 
 
 Do this by starting a session in R:
 
-> module load gcc
+module load gcc
+module load goolf R
+R
 
-> module load goolf R
-
-> R
 
 [You should now have an R session open in your terminal window]
 
@@ -41,3 +40,9 @@ Exemplar screengrabs highlighting where the files need to be changed in order to
 
 
 4)  Finally, you will also need to update the classpaths in your bashrc file with your computing ID and install location so that java will work
+
+***
+
+***
+
+***
