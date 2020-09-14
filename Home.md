@@ -21,12 +21,13 @@ Do this by starting a session in R:
 [You should now have an R session open in your terminal window]
 
 within R, type the following series of commands:
-> install.packages(c("devtools", "dplyr", "tidyr", "readr", "testthat", "assertthat", "roxygen2"))
-> devtools::install_github("krlmlr/mockr")
+
+`install.packages(c("devtools", "dplyr", "tidyr", "readr", "testthat", "assertthat", "roxygen2"))`
+`devtools::install_github("krlmlr/mockr")`
 
 now, quit R by typing:
 
-> q()
+`q()`
 
 
 
@@ -41,10 +42,10 @@ Note that you will need to substitute your computing ID in the makescript, run_m
 Exemplar screengrabs highlighting where the files need to be changed in order to work, (including changing permissions) may be found in the screengrabs directory.
 
 
-4)  Finally, you will also need to update the classpaths in your bashrc file with your computing ID and install location so that java will work
+4)  Finally, you will also need to update the classpaths in your bashrc file with your computing ID and gcam install location so that java will work.
+Open the bashrc file from the terminal as follows:
 
-***
+`vi ~/.bashrc`
 
-***
 
-***
+A screenshot with the required changes to the bashrc file is provided in the screengrabs folder. 
