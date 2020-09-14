@@ -36,13 +36,18 @@ now, quit R by typing:
 
 The makescript included here should automatically move into place and unpack the zipfiles during the build process, creating a separate "gcam" directory from which you will actually run the model.  
 
-Note that you will need to substitute your computing ID in the makescript, run_model, and master shell scripts before attempting to compile/run GCAM.  Additionally, you will need to change the permissions on all scripts to make them executable 
+Note that you will need to substitute your computing ID and desired directory name in the makescript, run_model, and master shell scripts, as well as the gcam_build.setup file, before attempting to compile/run GCAM.  Additionally, you will need to change the permissions on all scripts to make them executable 
 
 
 Exemplar screengrabs highlighting where the files need to be changed in order to work, (including changing permissions) may be found in the screengrabs directory.
 
 
-4)  Finally, you will also need to update the classpaths in your bashrc file with your computing ID and gcam install location so that java will work.
+4) Now that you have appropriately set 
+
+
+
+
+5)  Finally, you will also need to update the classpaths in your bashrc file with your computing ID and gcam install location so that java will work.
 Open the bashrc file from the terminal as follows:
 
 `vi ~/.bashrc`
