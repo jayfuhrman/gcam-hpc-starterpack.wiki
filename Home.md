@@ -12,7 +12,9 @@ After downloading both zipfiles and this directory, place both zip files in the 
 Do this by starting a session in R:
 
 module load gcc
+
 module load goolf R
+
 R
 
 
