@@ -1,2 +1,4 @@
 Welcome to the gcam-installation wiki!  
-Here, step-by-step instructions are provided to set up and install gcam, its dependent packages, and run the model for the first time
+Here, step-by-step instructions are provided to set up and install the Global Change Analysis Model (GCAM) and its dependent packages, and run the model for the first time on the University of Virginia's High Performance Computing Cluster, Rivanna.  
+
+This repository represents many hours of accumulated knowledge from UVA's research computing and GCAM's model development staffs.  It is intended that a new UVA engineering Master's or PhD student with limited experience running code from the command line will be able to use this to install GCAM and run the "gcam reference scenario" while avoiding most (hopefully all) previously-encountered hurdles.
