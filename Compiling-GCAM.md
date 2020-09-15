@@ -1,7 +1,7 @@
 Because we are installing GCAM on a cluster to enable us to run multiple scenarios at once, running the model isn't as simple as just clicking on an icon. We must first build the code from source and create the input files from scratch with the gcam data system. This page will guide you through how to do this.    
 
 To begin, download the gcam-core zipfile from https://github.com/JGCRI/gcam-core You will also need the hector-gcam-integration zipfile from https://github.com/JGCRI/hector/archive/gcam-integration.zip
-After downloading both zipfiles and this directory, place both zip files in the top level of this directory.
+After downloading both zipfiles and this directory, place both zip files in the top level of this directory (i.e., the one you've just downloaded from this github repository).
 
 Install the dependency packages required to run the gcam data system, which is an R package that creates the XML files read in by the GCAM model.
 Do this by starting a session in R:
