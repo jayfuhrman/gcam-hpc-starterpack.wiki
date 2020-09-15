@@ -37,6 +37,7 @@ Now that you have appropriately set your file paths as specified above, run the 
 If everything works correctly, this should take up to 40 minutes to compile the GCAM core model, and generate the input files.
 
 Before finally running GCAM, you will need to update the classpaths in your bashrc file with your computing ID and gcam install location so that java will work. Open the bashrc file from the terminal as follows:
+
 `vi ~/.bashrc`
 
 A screenshot with the required changes to the bashrc file is provided in the screengrabs folder.
