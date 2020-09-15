@@ -48,4 +48,4 @@ hit the 'esc' key to exit from edit mode
 
 then:
 
-`:wq` (enter)
+`:wq` (Then, hit Enter.  Here, the "w" indicates "write" while the "q" means "quit")
