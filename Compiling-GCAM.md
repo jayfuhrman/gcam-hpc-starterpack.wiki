@@ -19,14 +19,14 @@ Do this by starting a session in R from your terminal (hit the Enter key after e
 
 `R`
 
-[You should now have an R session open in your terminal window]
+_[You should now have an R session open in your terminal window]_
 
 within R, type (or copy and paste) the following series of commands, again hitting Enter after each line:
 
 `install.packages(c("devtools", "dplyr", "tidyr", "readr", "testthat", "assertthat", "roxygen2")) `
 `devtools::install_github("krlmlr/mockr")`
 
-During the install, you may be requested to specify a CRAN directory. Any one should work (try one of the US ones)
+_During the install, you may be requested to specify a CRAN directory. Any one should work (try one of the US ones)_
 
 after you've installed all the dependent R packages, quit R by typing:
 
