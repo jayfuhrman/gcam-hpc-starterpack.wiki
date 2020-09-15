@@ -60,3 +60,7 @@ Open the bashrc file from the terminal as follows:
 
 
 A screenshot with the required changes to the bashrc file is provided in the screengrabs folder. 
+
+After making the changes, you can save and quit the bashrc file as follows:
+
+:wq
