@@ -48,4 +48,4 @@ hit the 'esc' key to exit from edit mode
 
 then:
 
-`:wq`
+`:wq` (enter)
