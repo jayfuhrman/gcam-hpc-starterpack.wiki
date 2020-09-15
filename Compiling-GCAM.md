@@ -4,7 +4,7 @@ To begin, download the gcam-core zipfile from https://github.com/JGCRI/gcam-core
 After downloading both zipfiles and this directory, place both zip files in the top level of this directory (i.e., the one you've just downloaded from this github repository).
 
 Install the dependency packages required to run the gcam data system, which is an R package that creates the XML files read in by the GCAM model.
-Do this by starting a session in R:
+Do this by starting a session in R from your terminal (hit the Enter key after each line):
 
 `module load gcc`
 
