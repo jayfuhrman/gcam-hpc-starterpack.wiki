@@ -44,4 +44,8 @@ A screenshot with the required changes to the bashrc file is provided in the scr
 
 After making the changes, you can save and quit the bashrc file as follows:
 
+hit the 'esc' key to exit from edit mode 
+
+then:
+
 `:wq`
