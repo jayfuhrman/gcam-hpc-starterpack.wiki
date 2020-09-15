@@ -3,7 +3,12 @@ Because we are installing GCAM on a cluster to enable us to run multiple scenari
 To begin, download the gcam-core zipfile from https://github.com/JGCRI/gcam-core You will also need the hector-gcam-integration zipfile from https://github.com/JGCRI/hector/archive/gcam-integration.zip
 After downloading both zipfiles and this directory, place both zip files in the top level of this directory (i.e., the one you've just downloaded from this github repository).
 
-Install the dependency packages required to run the gcam data system, which is an R package that creates the XML files read in by the GCAM model.
+
+
+## Install the dependency packages required to run the gcam data system 
+
+The gcam data system is an R package that creates the XML files read in by the GCAM model.
+
 Do this by starting a session in R from your terminal (hit the Enter key after each line):
 
 `module load gcc`
@@ -25,22 +30,28 @@ after you've installed all the dependent R packages, quit R by typing:
 
 `q()`
 
-## The makescript included here should automatically move into place and unpack the zipfiles during the build process, creating a separate "gcam" directory from which you will actually run the model.
+## Substitute your computing ID and desired GCAM directory names into the provided shell scripts. 
+
+The makescript included here should automatically move into place and unpack the zipfiles during the build process, creating a separate "gcam" directory from which you will actually run the model.
 
 Note that you will need to substitute your computing ID and desired directory name in the makescript, run_model, and master shell scripts, as well as the gcam_build.setup file, before attempting to compile/run GCAM. Additionally, you will need to change the permissions on all scripts to make them executable
 
 Exemplar screengrabs highlighting where the files need to be changed in order to work, (including changing permissions) may be found in the screengrabs directory.
 
+## Run the makescript
+
 Now that you have appropriately set your file paths as specified above, run the makescript from your terminal window:
 `./makescript.sh`
 
-If everything works correctly, this should take up to 40 minutes to compile the GCAM core model, and generate the input files.
+If everything works correctly, it could take up to 40 minutes to compile the GCAM core model, and generate the input files.  You can confirm everything worked by checking for a new ".exe" file in your exe directory (compilation), as well as a large number of ".xml" files in input/gcamdata/xml (data system) 
 
-Before finally running GCAM, you will need to update the classpaths in your bashrc file with your computing ID and gcam install location so that java won't throw an error when the model tries to call it. Open the bashrc file from the terminal as follows:
+## Set classpath in bashrc file
+
+Before finally running GCAM, you will need to update the classpath in your bashrc file with your computing ID and gcam install location so that java won't throw an error when the model tries to call it. Open the bashrc file from the terminal as follows:
 
 `vi ~/.bashrc`
 
-insert the following line into the file exactly as written:
+insert the following line into the file exactly as written (substituting your computing ID and desired directory name into the brackets, of course):
 
 `export CLASSPATH=/home/[YOUR COMPUTING ID]/[YOUR DESIRED DIRECTORY NAME]/libs/jars/*:/home/[YOUR COMPUTING ID AGAIN]/[YOUR DESIRED DIRECTORY NAME AGAIN]/output/modelinterface/ModelInterface.jar`
 
@@ -54,4 +65,8 @@ then type:
 
 `:wq`  (Here, the "w" indicates "write" while the "q" means "quit")
 
-Hit the enter key.  Your bashrc file should close and save the changes you've made
+Hit the enter key.  
+
+Your bashrc file should close and save the changes you've made.
+
+You should now be able to run GCAM (instructions on how to do this are provided in the next page).
