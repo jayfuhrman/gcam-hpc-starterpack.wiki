@@ -36,16 +36,22 @@ Now that you have appropriately set your file paths as specified above, run the 
 
 If everything works correctly, this should take up to 40 minutes to compile the GCAM core model, and generate the input files.
 
-Before finally running GCAM, you will need to update the classpaths in your bashrc file with your computing ID and gcam install location so that java will work. Open the bashrc file from the terminal as follows:
+Before finally running GCAM, you will need to update the classpaths in your bashrc file with your computing ID and gcam install location so that java won't throw an error when the model tries to call it. Open the bashrc file from the terminal as follows:
 
 `vi ~/.bashrc`
 
-A screenshot with the required changes to the bashrc file is provided in the screengrabs folder.
+insert the following line into the file exactly as written:
+
+`export CLASSPATH=/home/[YOUR COMPUTING ID]/[YOUR DESIRED DIRECTORY NAME]/libs/jars/*:/home/[YOUR COMPUTING ID AGAIN]/[YOUR DESIRED DIRECTORY NAME AGAIN]/output/modelinterface/ModelInterface.jar`
+
+Alternatively, a screenshot with the required changes to the bashrc file is provided in the screengrabs folder.
 
 After making the changes, you can save and quit the bashrc file as follows:
 
 hit the 'esc' key to exit from edit mode 
 
-then:
+then type:
 
-`:wq` (Then, hit Enter.  Here, the "w" indicates "write" while the "q" means "quit")
+`:wq`  (Here, the "w" indicates "write" while the "q" means "quit")
+
+Hit the enter key.  Your bashrc file should close and save the changes you've made
