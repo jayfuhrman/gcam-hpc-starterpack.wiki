@@ -10,6 +10,7 @@ After downloading both zipfiles and this directory, place both zip files in the 
 ## Install the dependency packages required to run the gcam data system 
 
 The gcam data system is an R package that creates the XML files read in by the GCAM model.
+When you compile the model from source for the first time, the provided scripts will run the GCAM data system to generate the required input files, which you will then use when running the model itself.  However, we first need to install the GCAM datasystem's dependency packages directly through R.
 
 Do this by starting a session in R from your terminal (hit the Enter key after each line):
 
