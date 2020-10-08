@@ -3,5 +3,17 @@ To run parallelized GCAM scenario permutations, we use two xml file types:
 ### 1. base configuration file
 * This file specifies paths to a base set of input files, as well as general model settings (e.g., how many model periods to run) to be read in for ALL scenarios in your permutation
 ### 2. permutation file
-* This file specifies groups (ComponentSets) of additional sets of input files (FileSets), to be read in "on top of" your base configuration file. Each FileSet-ComponentSet combination will become its own scenario.  
+* This file specifies groups (ComponentSets) of additional sets of input files (FileSets), to be read in "on top of" your base configuration file. Each  combination of FileSets from all ComponentSets will become its own scenario.  For example: if you want to run a sensitivity analysis of high and low costs of solar PV, you will create two FileSets, with subelements containing paths to modified input files for the high and low-cost Solar PV. These FileSets should in turn, be sub-elements of a Component-Set for SolarPV which contains all the FileSets you want (in this case 2, for a total of 2 scenarios).  If this is confusing, an example file, "batch_exemplar.xml" is provided in the configuration-sets directory.  
+
+You can also create an additional ComponentSet which contains, for example, high, medium and low cost for offshore wind. This allows you to permute all combinations of cost assumptions for SolarPV (2) and offshore wind (3), for a total of 6 scenarios.  You can add even more Component-Sets too, but note the factorial growth, so it is good to think carefully about designing the permutations to manage the number of runs you're doing to what you actually need.  If you want to do 10 or fewer runs, this is generally not an issue, but Rivanna is a shared computing resource, so larger sets of simultaneous runs may spend a longer time in the queue before they start, or error out all-together with a message like: "requested node configuration is not available".  This generally indicates you should reduce the number of simultaneous runs in your permutation.  
+
+You can start your first run from a terminal window:
+
+`cd [your GCAM directory]`
+`./master.sh configuration-sets/[your base configuration file] configuration-sets/[your permutation file]`
+
+
+This will start a program which walks you through generating separate config. files for each scenario you want, as well as confirming the number of scenarios you're running.  (Generally hit "y" through each step). At this stage, though, it is a good idea to make sure the number of runs _you_ think you are running, matches up what the _program_ thinks.  If not, you can cancel (ctrl + c) and modify your permutation file.  
+
+If everything works, the script will output a message "we're off and running with job #########"
 
