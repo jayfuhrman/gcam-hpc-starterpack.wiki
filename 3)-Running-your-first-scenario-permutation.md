@@ -10,6 +10,7 @@ You can also create an additional ComponentSet which contains, for example, high
 You can start your first run from a terminal window:
 
 `cd [your GCAM directory]`
+
 `./master.sh configuration-sets/[your base configuration file] configuration-sets/[your permutation file]`
 
 
