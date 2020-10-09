@@ -1,13 +1,15 @@
 To run parallelized GCAM scenario permutations, we use two xml file types:
 
 ### 1. base configuration file
-* This file specifies paths to a base set of input files, as well as general model settings (e.g., how many model periods to run) to be read in for ALL scenarios in your permutation
+* This file specifies paths to a base set of input files, as well as general model settings (e.g., how many model periods to run) to be read in for ALL scenarios in your permutation.  
 ### 2. permutation file
 * This file specifies groups (ComponentSets) of additional sets of input files (FileSets), to be read in "on top of" your base configuration file. Each  combination of FileSets from all ComponentSets will become its own scenario.  For example: if you want to run a sensitivity analysis of high and low costs of solar PV, you will create two FileSets, with subelements containing paths to modified input files for the high and low-cost Solar PV. These FileSets should in turn, be sub-elements of a Component-Set for SolarPV which contains all the FileSets you want (in this case 2, for a total of 2 scenarios).  If this is confusing, an example file, "batch_exemplar.xml" is provided in the configuration-sets directory.  
 
 You can also create an additional ComponentSet which contains, for example, high, medium and low cost for offshore wind. This allows you to permute all combinations of cost assumptions for SolarPV (2) and offshore wind (3), for a total of 6 scenarios.  You can add even more Component-Sets too, but note the factorial growth, so it is good to think carefully about designing the permutations to manage the number of runs you're doing to what you actually need.  If you want to do 10 or fewer runs, this is generally not an issue, but Rivanna is a shared computing resource, so larger sets of simultaneous runs may spend a longer time in the queue before they start, or error out all-together with a message like: "requested node configuration is not available".  This generally indicates you should reduce the number of simultaneous runs in your permutation.  
 
 You can start your first run from a terminal window:
+
+
 
 `cd [your GCAM directory]`
 
