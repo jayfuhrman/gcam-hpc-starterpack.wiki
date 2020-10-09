@@ -14,7 +14,7 @@ You can start your first run from a terminal window:
 `./master.sh configuration-sets/[your base configuration file] configuration-sets/[your permutation file]`
 
 
-This will start a program which walks you through generating separate config. files for each scenario you want, as well as confirming the number of scenarios you're running.  (Generally hit "y" through each step). At this stage, though, it is a good idea to make sure the number of runs _you_ think you are running, matches up what the _program_ thinks.  If not, you can cancel (ctrl + c) and modify your permutation file.  
+This will start a program which walks you through generating separate config. files for each scenario you want, as well as confirming the number of scenarios you're running.  (Generally hit "y" through each step). At this stage, though, it is a good idea to make sure the number of runs _you_ think you are running, matches up what the _program_ thinks.  If not, you can cancel (ctrl + c) and modify your permutation file.  After you've confirmed "y" at each step, the program will copy all the files you need to your "scratch" directory and begin the job. 
 
 If everything works, the script will output a message "we're off and running with job #########"
 
