@@ -9,7 +9,7 @@ You can also create an additional ComponentSet which contains, for example, high
 
 In this repository's configuration-sets directory, two additional files are provided.  
 
-To run the gcam reference scenario, use `configuration_empty_scenario_components.xml` as your base configuration file, and `reference_batch.xml` as your permutation file (even though in this case, you will only be doing one run).  This setup should work as of gcam version 5.3, but you can adapt to other versions by simply copying and pasting the contents of the exe/configuration_ref.xml ScenarioComponents into the reference_batch.xml file provided here.  
+To run the gcam reference scenario, use `configuration_empty_scenario_components.xml` as your base configuration file, and `reference_batch.xml` as your permutation file (even though in this case, you will only be doing one run).  This setup should work as of gcam version 5.3, but you can adapt to other versions by simply copying and pasting the input file path contents of the exe/configuration_ref.xml ScenarioComponents into the reference_batch.xml file provided here.  
 
 You can start your first run from a terminal window:
 
