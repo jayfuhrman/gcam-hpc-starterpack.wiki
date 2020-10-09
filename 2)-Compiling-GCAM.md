@@ -33,6 +33,7 @@ after you've installed all the dependent R packages, quit R by typing:
 
 `q()`
 
+
 ## Substitute your computing ID and desired GCAM directory names into the provided shell scripts. 
 
 The makescript included here should automatically move into place and unpack the zipfiles during the build process, creating a separate "gcam" directory from which you will actually run the model.
@@ -47,6 +48,24 @@ Now that you have appropriately set your file paths as specified above, run the 
 `./makescript.sh`
 
 If everything works correctly, it could take up to 40 minutes to compile the GCAM core model, and generate the input files.  You can confirm everything worked by checking for a new ".exe" file in your exe directory (compilation), as well as a large number of ".xml" files in input/gcamdata/xml (data system) 
+
+## Troubleshooting potential issues with gcamdata system
+
+The latest versions of some R packages (in particular, dplyr) may not be compatible with gcamdata for syntax reasons.  If your "makescript" finishes without populating the input/xml folder (i.e., all the input files GCAM needs to run) it is likely due to an issue with dplyr.  Check the terminal window for an error message and see the link below for a potential fix.
+
+https://github.com/JGCRI/gcam-core/issues/108
+
+If gcam builds from source successfully, but gcamdata runs into an error, you don't need to build from source again (unless you feel like waiting another 30 minutes)!  You can rerun just the data system to create the input files as follows:
+
+`cd [your gcam working directory]`
+
+`module load gcc`
+
+`module load goolf R`
+
+`make`
+
+GCAM datasystem should now run and populate input/xml with a bunch of .xml files.  
 
 ## Set classpath in bashrc file
 
