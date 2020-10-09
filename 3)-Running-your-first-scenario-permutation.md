@@ -18,3 +18,7 @@ This will start a program which walks you through generating separate config. fi
 
 If everything works, the script will output a message "we're off and running with job #########"
 
+After a few minutes, you may want to confirm the runs have started and all files have read in successfully by opening an "output_n.txt" file in your scratch directory.  If the model errored out because you messed up a file path, it's a lot better to find out now rather than the next morning when you were hoping to have results to process!
+
+
+
