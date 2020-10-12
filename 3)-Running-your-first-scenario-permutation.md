@@ -28,5 +28,5 @@ After a few minutes, you may want to confirm the runs have started and all files
 
 After a few hours (or overnight) the runs should have completed, and any queries you specified will be written into separate csv files in each exe_n directory.  
 
-**Note that each time you do a new scenario permutation, all exe_n directories will get overwritten by your new runs.  If you want to come back to the data from your current run later for further processing, you may want to create an "archive" or "old_runs" directory in scratch and cut and paste  all of the exe_n directories you want to keep there to "hide" them from being overwritten by your new runs (this is may be easier to do in FastX)**
+**Note that each time you do a new scenario permutation, all exe_n directories will get overwritten by your new runs.  If you want to come back to the data from your current run later for further processing, you may want to create an "archive" or "old_runs" directory in scratch and cut and paste  all of the exe_n directories you want to keep there to "hide" them from being overwritten by your new runs (this is may be easier to do in FastX).  These directories have many GB of data in each one, so "cutting" as opposed to copying and pasting into your archive folder will be much faster**
 
