@@ -1,3 +1,8 @@
+## All input files read in successfully before a fatal java error
+
+As of GCAM 5.3, the climate model, Hector is called AFTER the GCAM has run through all model periods.  However this causes a conflict when the climate xml file
+
+
 ## Errors related to querying output data
 
 If you get errors similar to the following in your slurm-nnnnnnn.out file when the model finishes and the automated querying process starts:
@@ -6,7 +11,7 @@ org.basex.core.BaseXException: Database 'database_basexdb' was not found.
         at org.basex.core.Command.execute(Command.java:94)
 
 
-This is almost always a filepath issue.  Make sure that all relative filepaths are set correctly, including in the configuration xml file that you are using. In the default "configuration_ref.xml" file there is a line specifying where the multi-GB database containing ALL results from your scenario run will be written:
+This is almost always a filepath issue.  Make sure that all relative filepaths are set correctly, including in the configuration xml file that you are using. In the default "configuration_ref.xml" file (but not the `configuration_empty_scenario_components.xml` provided for you) there is a line specifying where the multi-GB database containing ALL results from your scenario run will be written:
 
 `<Value write-output="1" append-scenario-name="0" name="xmldb-location">../output/database_basexdb</Value>`
 
