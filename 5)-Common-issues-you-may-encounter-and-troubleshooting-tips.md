@@ -21,6 +21,8 @@ This works well when we are running serial scenarios on a PC, but in our setup w
 
 ## Recompiling GCAM after Rivanna maintenance
 
-From time to time the UVA research computing staff make updates to rivanna that will require you to rebuild/recompile GCAM to maintain the most up-to-date library paths.  Otherwise, GCAM may error out when you try to run it.  Here, a "rebuild_gcam" shell script is provided that will automate this process for you (it may also be useful if and when you begin making updates to the actual C++ source code).  **Note that the provided makescript.sh will also eventually recompile your code.**  **But it will first overwrite your existing GCAM directory (and any files you may have in it!!) **  Therefore, use rebuild_gcam if all you need to do is recompile and not start from scratch.  
+From time to time the UVA research computing staff make updates to rivanna that will require you to rebuild/recompile GCAM to maintain the most up-to-date library paths.  Otherwise, GCAM may error out when you try to run it.  
+
+Here, a "rebuild_gcam" shell script is provided that will automate this process for you (it may also be useful if and when you begin making updates to the actual C++ source code).  **Note that the provided makescript.sh will also eventually recompile your code.**  **But it will first overwrite your existing GCAM directory (and any files you may have in it!!) **  Therefore, use rebuild_gcam if all you need to do is recompile and not start from scratch.  
 
 It will also re-run the GCAM data system's creation of all default input files, which takes 15+ minutes and is unnecessary if all you need to do is rebuild.  
