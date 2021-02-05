@@ -30,5 +30,7 @@ Therefore, use rebuild_gcam if all you need to do is recompile and not start fro
 To run this script:
 
 `cd [your GCAM working directory]`
+
+
 `./rebuild_gcam.sh`
 
