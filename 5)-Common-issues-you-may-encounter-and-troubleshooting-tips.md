@@ -18,3 +18,9 @@ This is almost always a filepath issue.  Make sure that all relative filepaths a
 This works well when we are running serial scenarios on a PC, but in our setup we want each scenario database to be contained in its respective exe_n directory, where we can then automatically pull only the data that we need out into csv files for further processing. Change this line as follows so that the query files provided (and for which a python script is also provided to automate the creation of new queries), can find the database to pull data from:
 
 `<Value write-output="1" append-scenario-name="0" name="xmldb-location">./db/database_basexdb</Value>`
+
+## Recompiling GCAM after Rivanna maintenance
+
+From time to time the UVA research computing staff make updates to rivanna that will require you to rebuild/recompile GCAM to maintain the most up-to-date library paths.  Otherwise, GCAM may error out when you try to run it.  Here, a "rebuild_gcam" shell script is provided that will automate this process for you (it may also be useful if and when you begin making updates to the actual C++ source code).  **Note that the provided makescript.sh will also eventually recompile your code.**  **But it will first overwrite your existing GCAM directory (and any files you may have in it!!) **  Therefore, use rebuild_gcam if all you need to do is recompile and not start from scratch.  
+
+It will also re-run the GCAM data system's creation of all default input files, which takes 15+ minutes and is unnecessary if all you need to do is rebuild.  
