@@ -49,7 +49,7 @@ Now that you have appropriately set your file paths as specified above, run the 
 
 If everything works correctly, it could take up to 40 minutes to compile the GCAM core model, and generate the input files.  You can confirm everything worked by checking for a new ".exe" file in your exe directory (compilation), as well as a large number of ".xml" files in input/gcamdata/xml (data system) 
 
-For simply rebuilding/recompiling GCAM, see [here](https://github.com/jayfuhrman/gcam-hpc-starterpack/wiki/5)-Common-issues-you-may-encounter-and-troubleshooting-tips)
+For simply rebuilding/recompiling GCAM, see [here](https://github.com/jayfuhrman/gcam-hpc-starterpack/wiki/5-Common-issues-you-may-encounter-and-troubleshooting-tips)
 ## Troubleshooting potential issues with gcamdata system
 
 The latest versions of some R packages (in particular, dplyr) may not be compatible with gcamdata for syntax reasons.  If your "makescript" finishes without populating the input/xml folder (i.e., all the input files GCAM needs to run) it is likely due to an issue with dplyr.  Check the terminal window for an error message and see the link below for a potential fix.
