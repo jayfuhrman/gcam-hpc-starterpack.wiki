@@ -34,3 +34,5 @@ To run this script:
 
 `./rebuild_gcam.sh`
 
+This should compile for ~15-20 minutes. 
+When its finished, you should see that exe/gcam.exe has a new timestamp and "BUILD COMPLETE" will print in your terminal window
