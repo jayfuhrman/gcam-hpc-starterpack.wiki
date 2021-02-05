@@ -27,7 +27,7 @@ within R, type (or copy and paste) the following series of commands, again hitti
 `install.packages(c("devtools", "dplyr", "tidyr", "readr", "testthat", "assertthat", "roxygen2","data.table")) `
 `devtools::install_github("krlmlr/mockr")`
 
-_During the install, you may be requested to specify a CRAN directory. Any one should work (try one of the US ones)_
+_During the install, you may be requested to specify a CRAN directory. Any one should work (try one of the US ones, and generally choose "yes" for all prompts)_
 
 after you've installed all the dependent R packages, quit R by typing:
 
