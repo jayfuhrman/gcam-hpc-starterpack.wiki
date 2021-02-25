@@ -1,6 +1,6 @@
 ## All input files read in successfully before a fatal java error
 
-As of GCAM 5.3, the climate model, Hector is called AFTER the GCAM has run through all model periods.  However this causes a conflict when the climate xml file
+As of GCAM 5.3, the climate model is called AFTER the GCAM has run through all model periods.  However this causes a conflict when the "hector" climate xml file is read in
 
 
 ## Errors related to querying output data
