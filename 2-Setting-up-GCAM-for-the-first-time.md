@@ -8,8 +8,6 @@ Next, create a "GCAM-install" folder and a "GCAM-core" folder in your home direc
 
 Download 1) the gcam-core zipfile from https://github.com/JGCRI/gcam-core, 2) the hector-gcam-integration zipfile from https://github.com/JGCRI/hector/archive/gcam-integration.zip, and 3) this (unzipped) gcam-hpc-starterpack directory. Place the two zipfiles and all the contents from this gcam-hpc-starterpack directory in your GCAM-install directory. An easy way to copy files from your local machine to your Rivanna account is using WinSCP, a free SSH file transfer protocol. ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/zipfile_transfer.png) ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/starterpack_transfer.png)
 
-After downloading both zipfiles and this directory, place both zip files in the top level of this directory (i.e., the one you've just downloaded and unzipped from this github repository).
-
 
 ## Install the dependency packages required to run the gcam data system 
 
