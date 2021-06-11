@@ -29,7 +29,10 @@ If everything works, the script will output a message "we're off and running wit
 
 ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/running_first_scenario.png)
 
-After a few minutes, you may want to confirm the runs have started and all files have read in successfully by checking for a bunch of new "exe_n" directories (each containing an individual scenario) and/or opening an "output_n.txt" file contained within these directories in scratch.  If the model errored out because you messed up a file path, it's a lot better to find out now rather than the next morning when you were hoping to have results to process!
+After a few minutes, you may want to confirm the runs have started and all files have read in successfully by checking for a bunch of new "exe_n" directories (each containing an individual scenario) and/or opening an "output_n.txt" file contained within these directories in **scratch**. Note the difference in directory paths to access scratch. If the model errored out because you messed up a file path, it's a lot better to find out now rather than the next morning when you were hoping to have results to process!
+
+![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/exe_0.png)
+![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/output_0.png)
 
 After a few hours (or overnight) the runs should have completed, and any queries you specified will be written into separate csv files in each exe_n directory.  
 
