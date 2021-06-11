@@ -1,5 +1,8 @@
 ## 
 
+The first time setting up GCAM, you will need to 1) copy all the query files in GCAM-install/queries/output to GCAM-core/output/queries and 2) copy all the xmldb_batch files from GCAM-install/queries/exe to GCAM-core/exe. You can do so by replacing your student id and running the copy_queries.sh shell script in GCAM-install.
+![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/copy_queries.png)
+
 ## Automating the creation of new queries with python
 
 In the queries directory, a self-documenting python script `batch_query_generator.py` is provided to automate the creation of new, individual queries.  It is intended that this will avoid copy/paste errors (specifically with respect to filepaths), as well as java errors that may arise from them, which may cause issues for new gcam users.
