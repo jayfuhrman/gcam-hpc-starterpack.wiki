@@ -1,7 +1,7 @@
 ## Running preset queries
 When you run a scenario permutation, the run_model.sh file should call those .xml queries in GCAM-core/output/queries automatically after the model run is finished. Basically, it calls java to read a pointer .xml file (in each exe_* folder from your scenario permutation in scratch) which will in turn point to a corresponding query file (a .xml in GCAM-core/output/queries) that actually runs the query. The .xml query file reads the output data from the model run in exe_0/db/database_basexdb/ (in scratch) and outputs .csv files that are easy to read for each query in each exe_* directory in scratch.
 
-Here is an example:
+Here is an example for CO2 concentrations globally:
 ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/query_output_example.png)
 
 ## Automating the creation of new queries with python
