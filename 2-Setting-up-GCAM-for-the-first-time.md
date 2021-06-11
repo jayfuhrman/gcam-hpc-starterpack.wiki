@@ -1,10 +1,12 @@
 ## Download the GCAM core model (economy) and Hector (climate) 
 
-Because we are installing GCAM on a cluster to enable us to run multiple scenarios at once, running the model isn't as simple as just clicking on an icon, as we can do on a Windows PC. We must first build the code from source and create the input files from scratch with the gcam data system. This page will guide you through how to do this.    
+Because we are installing GCAM on a cluster to enable us to run multiple scenarios at once, running the model isn't as simple as just clicking on an icon, as we can do on a Windows PC. We must first build the code from source and create the input files from scratch with the gcam data system. This page will guide you through how to do this.
 
-To begin, download the gcam-core zipfile from https://github.com/JGCRI/gcam-core You will also need the hector-gcam-integration zipfile from https://github.com/JGCRI/hector/archive/gcam-integration.zip
+To begin, login to Rivanna using a web portal (e.g. Open OnDemand), secure shell terminal (e.g. MobaXterm), or a remote desktop environment (e.g. FastX). You can find more information about logging in on the [Rivanna "Logging In" webpage](https://www.rc.virginia.edu/userinfo/rivanna/login/). This wiki tutorial will demonstrate installing GCAM using MobaXterm. 
+
+Next, create a "GCAM-install" folder and a "GCAM-core" folder in your home directory. (Add image of directories). Download 1) the gcam-core zipfile from https://github.com/JGCRI/gcam-core, 2) the hector-gcam-integration zipfile from https://github.com/JGCRI/hector/archive/gcam-integration.zip, and 3) this (unzipped) gcam-hpc-starterpack directory. Place the two zipfiles and all the contents from this gcam-hpc-starterpack directory in your GCAM-install directory. An easy way of copying files from your local machine to your Rivanna account is using WinSCP, a free SSH file transfer protocol. (Add 2 images of WinSCP and files).
+
 After downloading both zipfiles and this directory, place both zip files in the top level of this directory (i.e., the one you've just downloaded and unzipped from this github repository).
-
 
 
 ## Install the dependency packages required to run the gcam data system 
@@ -12,11 +14,9 @@ After downloading both zipfiles and this directory, place both zip files in the 
 The gcam data system is an R package that creates the XML files read in by the GCAM model.
 When you compile the model from source for the first time, the provided scripts will run the GCAM data system to generate the required input files, which you will then use when running the model itself.  However, we first need to install the GCAM datasystem's dependency packages directly through R.
 
-Do this by starting a session in R from your terminal (hit the Enter key after each line):
+Do this by starting a session in R from your terminal in Rivanna (hit the Enter key after each line):
 
-`module load gcc`
-
-`module load goolf R`
+`module load goolf/7.1.0_3.1.4 R`
 
 `R`
 
@@ -36,9 +36,9 @@ after you've installed all the dependent R packages, quit R by typing:
 
 ## Substitute your computing ID and desired GCAM directory names into the provided shell scripts. 
 
-The makescript included here should automatically move into place and unpack the zipfiles during the build process, creating a separate "gcam" directory from which you will actually run the model.
+The makescript included here (here being the startpack that you now have in your GCAM-install folder) should automatically move into place and unpack the zipfiles during the build process, creating a separate "gcam" directory from which you will actually run the model.
 
-Note that you will need to substitute your computing ID and desired directory name in the makescript, run_model, and master shell scripts, as well as the gcam_build.setup file, before attempting to compile/run GCAM. **Additionally, you will need to change the permissions on all scripts (i.e., any file ending with ".sh") to make them executable (otherwise you will get a permission denied error)**
+Note that you will need to substitute your computing ID and desired directory name in the makescript (add image), run_model (add image), and master (add image) shell scripts, as well as the gcam_build.setup file (add image), before attempting to compile/run GCAM. **Additionally, you will need to change the permissions on all scripts (i.e., any file ending with ".sh") to make them executable (otherwise you will get a permission denied error)**
 
 Exemplar screengrabs highlighting where the files need to be changed in order to work, (including changing permissions) may be found in the screengrabs directory.
 
@@ -47,9 +47,9 @@ Exemplar screengrabs highlighting where the files need to be changed in order to
 Now that you have appropriately set your file paths as specified above, run the makescript from your terminal window:
 `./makescript.sh`
 
-If everything works correctly, it could take up to 40 minutes to compile the GCAM core model, and generate the input files.  You can confirm everything worked by checking for a new ".exe" file in your exe directory (compilation), as well as a large number of ".xml" files in input/gcamdata/xml (data system) 
+If everything works correctly, it could take up to 40 minutes to compile the GCAM core model, and generate the input files.  You can confirm everything worked by checking for a new ".exe" file in your exe directory (compilation) (add image), as well as a large number of ".xml" files in input/gcamdata/xml (data system) (add image).
 
-For simply rebuilding/recompiling GCAM (e.g., after rivanna system maintenance), see [here](https://github.com/jayfuhrman/gcam-hpc-starterpack/wiki/5-Common-issues-you-may-encounter-and-troubleshooting-tips)
+For simply rebuilding/recompiling GCAM (e.g., after Rivanna system maintenance), see [here](https://github.com/jayfuhrman/gcam-hpc-starterpack/wiki/5-Common-issues-you-may-encounter-and-troubleshooting-tips)
 ## Troubleshooting potential issues with gcamdata system
 
 The latest versions of some R packages (in particular, dplyr) may not be compatible with gcamdata for syntax reasons.  If your "makescript" finishes without populating the input/xml folder (i.e., all the input files GCAM needs to run) it is likely due to an issue with dplyr.  Check the terminal window for an error message and see the link below for a potential fix.
@@ -60,9 +60,7 @@ If gcam builds from source successfully, but gcamdata runs into an error, you do
 
 `cd [your gcam working directory]`
 
-`module load gcc`
-
-`module load goolf R`
+`module load goolf/7.1.0_3.1.4 R`
 
 `make`
 
