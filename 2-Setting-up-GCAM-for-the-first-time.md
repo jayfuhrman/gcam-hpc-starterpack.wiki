@@ -41,10 +41,9 @@ after you've installed all the dependent R packages, quit R by typing:
 The makescript included here (here being the starterpack that you now have in your GCAM-install folder) should automatically move into place and unpack the zipfiles during the build process, creating a separate "gcam" directory from which you will actually run the model.
 
 Note that you will need to substitute your computing ID and desired directory name in:
-[makescript.sh](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/makescript_screenshot.PNG), [run_model.sh](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/run_model_screenshot.PNG), and and [master.sh](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/master_screenshot.PNG) shell scripts, as well as the [gcam_build.setup](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/gcambuild_screenshot.PNG) file (add image), before attempting to compile/run GCAM. **Additionally, you will need to change the permissions on all scripts (i.e., any file ending with ".sh") to make them executable (otherwise you will get a permission denied error)**
+[makescript.sh](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/makescript_screenshot.PNG), [run_model.sh](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/run_model_screenshot.PNG), and and [master.sh](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/master_screenshot.PNG) shell scripts, as well as the [gcam_build.setup](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/gcambuild_screenshot.PNG) file, before attempting to compile/run GCAM. **Additionally, you will need to change the permissions on all scripts (i.e., any file ending with ".sh") to make them executable (otherwise you will get a permission denied error)**
 ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/makescript_permissions.png)
 
-Exemplar screengrabs highlighting where the files need to be changed in order to work, (including changing permissions) may be found in the screengrabs directory.
 
 ## Run the makescript
 
