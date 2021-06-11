@@ -50,7 +50,7 @@ Note that you will need to substitute your computing ID and desired directory na
 Now that you have appropriately set your file paths as specified above, run the makescript from your terminal window:
 `./makescript.sh`
 
-If everything works correctly, it could take up to 40 minutes to compile the GCAM core model, and generate the input files.  You can confirm everything worked by checking for a new ".exe" file in your exe directory (compilation), as well as a large number of ".xml" files in input/gcamdata/xml (data system).
+If everything works correctly, it could take up to 40 minutes to compile the GCAM core model, and generate the input files.  You can confirm everything worked by checking for a new ".exe" file in your GCAM-core/exe directory (compilation), as well as a large number of ".xml" files in GCAM-core/input/gcamdata/xml (data system).
 ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/exe.png)
 ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/input_data_xml.png)
 
