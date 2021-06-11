@@ -4,6 +4,9 @@ When you run a scenario permutation, the run_model.sh file should call those .xm
 Here is an example for CO2 concentrations globally:
 ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/query_output_example.png)
 
+If you want to process model results after a model run and avoid having to re-run the model, you can go to postproc_scratch.sh script to indicate which query you want to run and run the script from the terminal: `./postproc_scratch.sh`.
+![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/postproc_scratch.png)
+
 ## Automating the creation of new queries with python
 
 In the queries directory, a self-documenting python script `batch_query_generator.py` is provided to automate the creation of new, individual queries.  It is intended that this will avoid copy/paste errors (specifically with respect to filepaths), as well as java errors that may arise from them, which may cause issues for new gcam users.
