@@ -10,6 +10,7 @@ You can also create an additional ComponentSet which contains, for example, high
 In this repository's configuration-sets directory, two additional files are provided.  
 
 To run the gcam reference scenario, use `configuration_empty_scenario_components.xml` as your base configuration file, and `reference_batch.xml` as your permutation file (even though in this case, you will only be doing one run).  This setup should work as of gcam version 5.3, but you can adapt to other versions by simply copying and pasting the input file path contents of the exe/configuration_ref.xml ScenarioComponents into the reference_batch.xml file provided here.  
+![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/configuration-sets.png)
 
 
 ### 3. Starting a new set of runs from the command line
@@ -25,6 +26,8 @@ You can start your first run from a terminal window:
 This will start a program which walks you through generating separate config. files for each scenario you want, as well as confirming the number of scenarios you're running.  (Generally hit "y" through each step). At this stage, though, it is a good idea to make sure the number of runs _you_ think you are running, matches up what the _program_ thinks.  If not, you can cancel (ctrl + c) and modify your permutation file.  After you've confirmed "y" at each step, the program will copy all the files you need to your "scratch" directory and begin the job. 
 
 If everything works, the script will output a message "we're off and running with job #########"
+
+![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/running_first_scenario.png)
 
 After a few minutes, you may want to confirm the runs have started and all files have read in successfully by checking for a bunch of new "exe_n" directories (each containing an individual scenario) and/or opening an "output_n.txt" file contained within these directories in scratch.  If the model errored out because you messed up a file path, it's a lot better to find out now rather than the next morning when you were hoping to have results to process!
 
