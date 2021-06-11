@@ -50,7 +50,9 @@ Note that you will need to substitute your computing ID and desired directory na
 Now that you have appropriately set your file paths as specified above, run the makescript from your terminal window:
 `./makescript.sh`
 
-If everything works correctly, it could take up to 40 minutes to compile the GCAM core model, and generate the input files.  You can confirm everything worked by checking for a new ".exe" file in your exe directory (compilation) (add image), as well as a large number of ".xml" files in input/gcamdata/xml (data system) (add image).
+If everything works correctly, it could take up to 40 minutes to compile the GCAM core model, and generate the input files.  You can confirm everything worked by checking for a new ".exe" file in your exe directory (compilation), as well as a large number of ".xml" files in input/gcamdata/xml (data system).
+![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/exe.png)
+![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/input_data_xml.png)
 
 For simply rebuilding/recompiling GCAM (e.g., after Rivanna system maintenance), see [here](https://github.com/jayfuhrman/gcam-hpc-starterpack/wiki/5-Common-issues-you-may-encounter-and-troubleshooting-tips)
 ## Troubleshooting potential issues with gcamdata system
@@ -79,7 +81,7 @@ insert the following line into the file exactly as written (substituting your co
 
 `export CLASSPATH=/home/[YOUR COMPUTING ID]/[YOUR DESIRED DIRECTORY NAME]/libs/jars/*:/home/[YOUR COMPUTING ID AGAIN]/[YOUR DESIRED DIRECTORY NAME AGAIN]/output/modelinterface/ModelInterface.jar`
 
-Alternatively, a screenshot with the required changes to the bashrc file is provided in the screengrabs folder.
+![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/bashrc_screenshot.PNG)
 
 After making the changes, you can save and quit the bashrc file as follows:
 
