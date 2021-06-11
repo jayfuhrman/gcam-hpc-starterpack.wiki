@@ -5,6 +5,7 @@ Because we are installing GCAM on a cluster to enable us to run multiple scenari
 To begin, login to Rivanna using a web portal (e.g. Open OnDemand), secure shell terminal (e.g. MobaXterm), or a remote desktop environment (e.g. FastX). You can find more information about logging in on the [Rivanna "Logging In" webpage](https://www.rc.virginia.edu/userinfo/rivanna/login/). This wiki tutorial will demonstrate installing GCAM using MobaXterm. 
 
 Next, create a "GCAM-install" folder and a "GCAM-core" folder in your home directory: ![image](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/starting_directories.png)
+
 Download 1) the gcam-core zipfile from https://github.com/JGCRI/gcam-core, 2) the hector-gcam-integration zipfile from https://github.com/JGCRI/hector/archive/gcam-integration.zip, and 3) this (unzipped) gcam-hpc-starterpack directory. Place the two zipfiles and all the contents from this gcam-hpc-starterpack directory in your GCAM-install directory. An easy way to copy files from your local machine to your Rivanna account is using WinSCP, a free SSH file transfer protocol. ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/zipfile_transfer.png) ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/starterpack_transfer.png)
 
 After downloading both zipfiles and this directory, place both zip files in the top level of this directory (i.e., the one you've just downloaded and unzipped from this github repository).
@@ -37,7 +38,7 @@ after you've installed all the dependent R packages, quit R by typing:
 
 ## Substitute your computing ID and desired GCAM directory names into the provided shell scripts. 
 
-The makescript included here (here being the startpack that you now have in your GCAM-install folder) should automatically move into place and unpack the zipfiles during the build process, creating a separate "gcam" directory from which you will actually run the model.
+The makescript included here (here being the starterpack that you now have in your GCAM-install folder) should automatically move into place and unpack the zipfiles during the build process, creating a separate "gcam" directory from which you will actually run the model.
 
 Note that you will need to substitute your computing ID and desired directory name in the makescript (add image), run_model (add image), and master (add image) shell scripts, as well as the gcam_build.setup file (add image), before attempting to compile/run GCAM. **Additionally, you will need to change the permissions on all scripts (i.e., any file ending with ".sh") to make them executable (otherwise you will get a permission denied error)**
 
