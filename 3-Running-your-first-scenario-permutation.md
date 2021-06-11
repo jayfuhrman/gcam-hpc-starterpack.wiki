@@ -34,7 +34,8 @@ After a few minutes, you may want to confirm the runs have started and all files
 ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/exe_0.png)
 ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/output_0.png)
 
-After a few hours (or overnight) the runs should have completed, and any queries you specified will be written into separate csv files in each exe_n directory.  
+After a few hours (or overnight) the runs should have completed, and any queries you specified will be written into separate csv files in each exe_n directory. In the meantime, you can check the status of your model run on the Rivanna using the command `squeue -u [your computing id]`
+![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/squeue.png)
 
 **Note that each time you do a new scenario permutation, all exe_n directories will get overwritten by your new runs.  If you want to come back to the data from your current run later for further processing, you may want to create an "archive" or "old_runs" directory in scratch and cut and paste  all of the exe_n directories you want to keep there to "hide" them from being overwritten by your new runs (this is may be easier to do in FastX).  These directories have many GB of data in each one, so "cutting" as opposed to copying and pasting into your archive folder will be much faster**
 
