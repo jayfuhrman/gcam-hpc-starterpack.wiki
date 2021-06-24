@@ -11,7 +11,7 @@ If you want to process model results after a model run and avoid having to re-ru
 
 **The queries and pointer files included in this package should be more than sufficient to begin using GCAM and understanding its output data. Therefore, this section should be returned to once you feel comfortable enough working with the model to understand what additional data you might need for your work**
 
-In the GCAM-install/queries directory, a self-documenting python script `batch_query_generator.py` is provided to automate the creation of new, individual queries. There is also a `batch_query_generator_us_state.py` file that creates state-level queries for GCAM-USA. 
+In the GCAM-install/java_queries/output/queries directory, a self-documenting python script `batch_query_generator.py` is provided to automate the creation of new, individual queries. There is also a `batch_query_generator_us_state.py` file that creates state-level queries for GCAM-USA. 
 
 Each of these scripts go into a a file called Main_queries.xml, which contains ALL queries available in the standard release of GCAM.  The script will extract the xml element of the individual query you want, puts it in its own file which is written to output/queries, and also creates a second file that points to the new query file. This second file is written to your exe directory. 
 
