@@ -11,7 +11,7 @@ If you want to process model results after a model run and avoid having to re-ru
 
 In the GCAM-install/queries directory, a self-documenting python script `batch_query_generator.py` is provided to automate the creation of new, individual queries.  It is intended that this will avoid copy/paste errors (specifically with respect to filepaths), as well as java errors that may arise from them, which may cause issues for new gcam users.
 
-**NOTE: These python scripts need to be placed in `[your gcam-core directory]/output/queries` in order to find the filepaths specified in the script**
+**NOTE: These python scripts need to be placed in `[your gcam-core directory]/output/queries` in order to find the filepaths specified in the script.  The makescript should do this automatically but it can also be done automatically**
 
 You can open this script using spyder or another python IDE.
 
