@@ -9,9 +9,14 @@ If you want to process model results after a model run and avoid having to re-ru
 
 ## Automating the creation of new queries with python
 
-In the GCAM-install/queries directory, a self-documenting python script `batch_query_generator.py` is provided to automate the creation of new, individual queries.  It is intended that this will avoid copy/paste errors (specifically with respect to filepaths), as well as java errors that may arise from them, which may cause issues for new gcam users.
+**The queries and pointer files included in this package should be more than sufficient to begin using GCAM and understanding its output data. Therefore, this section should be returned to once you feel comfortable enough working with the model to understand what additional data you might need for your work**
 
-**NOTE: These python scripts need to be placed in `[your gcam-core directory]/output/queries` in order to find the filepaths specified in the script.  The makescript should do this automatically but it can also be done automatically**
+In the GCAM-install/queries directory, a self-documenting python script `batch_query_generator.py` is provided to automate the creation of new, individual queries. There is also a batch_query_generator_us_state.py file that creates state-level queries for GCAM-USA. Each of these scripts go into a a file called Main_queries.xml, which contains ALL queries available in the standard release of GCAM.  The script will extract the xml element of the individual query you want, puts it in its own file which is written to output/queries, and also creates a second file that points to the new query file. 
+This second file is written to your exe directory. Finally, it outputs a string which can then be copied and pasted into your run_model.sh file, which actually calls java to access the pointer file, which then directs to the query file. It is intended that this will avoid tedium as well as copy/paste errors (specifically with respect to filepaths), and java errors that may arise from them, which may cause issues for new gcam users.  
+
+**NOTE: These python scripts need to be placed in `[your gcam-core directory]/output/queries` in order to find the filepaths specified in the script.  The makescript should do this automatically but it can also be done manually**
+
+
 
 You can open this script using spyder or another python IDE.
 
