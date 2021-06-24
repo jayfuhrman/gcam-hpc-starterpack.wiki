@@ -21,7 +21,8 @@ Finally, it outputs a string which can then be copied and pasted into your `run_
 
 
 
-You can open this script using spyder or another python IDE.
+You can open this script using spyder or another python IDE. 
+Included here is a short shell script to start spyder (`spyder.sh`)
 
 This script takes as arguments your gcam working directory (GCAM-core), as well as a list of new queries you want to run (query_strs).  To create a new query, simply set these to the values you want (for query_str this should be the exact string from the model interface)
 
