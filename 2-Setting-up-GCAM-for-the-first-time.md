@@ -4,6 +4,12 @@ Because we are installing GCAM on a cluster to enable us to run multiple scenari
 
 To begin, login to Rivanna using a web portal (e.g. Open OnDemand), secure shell terminal (e.g. MobaXterm), or a remote desktop environment (e.g. FastX). You can find more information about logging in on the [Rivanna "Logging In" webpage](https://www.rc.virginia.edu/userinfo/rivanna/login/). This wiki tutorial will demonstrate installing GCAM using MobaXterm. 
 
+Open a terminal window and clone this repository into your rivanna home directory:
+
+`git clone git@github.com:jayfuhrman/gcam-hpc-starterpack.git`
+
+You should now have a new folder (gcam-hpc-starterpack) in your home directory.
+
 Download 1) the gcam-core zipfile from https://github.com/JGCRI/gcam-core, 2) the hector-gcam-integration zipfile from https://github.com/JGCRI/hector/archive/gcam-integration.zip, and 3) this (unzipped) gcam-hpc-starterpack directory. Place the two zipfiles and all the contents from this gcam-hpc-starterpack directory in your GCAM-install directory. An easy way to copy files from your local machine to your Rivanna account is using WinSCP, a free SSH file transfer protocol. ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/zipfile_transfer.png) ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/starterpack_transfer.png)
 
 
