@@ -17,7 +17,7 @@ Each of these scripts go into a a file called Main_queries.xml, which contains A
 
 Finally, it outputs a string which can then be copied and pasted into your `run_model.sh` file and/or `postproc_scratch.sh` file, which actually calls java to access the pointer file, which then directs to the query file. (SUPER CONVOLUTED, I KNOW!) It is intended that this will avoid tedium as well as copy/paste errors (specifically with respect to filepaths), and java errors that may arise from them, which may cause issues for new gcam users.  
 
-**NOTE: These python scripts need to be placed in `[your gcam-core directory]/output/queries` in order to find the filepaths specified in the script.  The makescript should do this automatically but it can also be done manually**
+**NOTE: These python scripts need to be placed in `GCAM-core/output/queries` in order to find the filepaths specified in the script.  The makescript should do this automatically but it can also be done manually**
 
 
 
