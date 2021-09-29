@@ -40,7 +40,7 @@ after you've installed all the dependent R packages, quit R by typing:
 
 ## Substitute your computing ID and desired GCAM directory names into the provided shell scripts. 
 
-The makescript included here (here being the starterpack that you now have in your GCAM-install folder) should automatically move into place and unpack the zipfiles during the build process, creating a separate "gcam" directory from which you will actually run the model.
+The makescript included here (here being the starterpack that you now have in your GCAM-install folder) should automatically move into place and unpack the zipfiles during the build process, creating a separate "GCAM-core" directory from which you will actually run the model.
 
 Note that you will need to substitute your computing ID and desired directory name in:
 [makescript.sh](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/makescript_screenshot.PNG), [run_model.sh](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/run_model_screenshot.PNG), [copy_queries.sh](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/copy_queries.png), and [master.sh](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/master_screenshot.PNG) shell scripts, as well as the [gcam_build.setup](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/gcambuild_screenshot.PNG) file, before attempting to compile/run GCAM. **Additionally, you will need to change the permissions on all scripts (i.e., any file ending with ".sh") to make them executable (otherwise you will get a permission denied error)**
