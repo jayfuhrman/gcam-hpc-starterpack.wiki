@@ -17,7 +17,7 @@ To run the gcam reference scenario, use `configuration_empty_scenario_components
 You can start your first run from a terminal window:
 
 
-`cd [your GCAM directory]`
+`cd GCAM-core`
 
 `./master.sh configuration-sets/[your base configuration file] configuration-sets/[your permutation file]`
 
