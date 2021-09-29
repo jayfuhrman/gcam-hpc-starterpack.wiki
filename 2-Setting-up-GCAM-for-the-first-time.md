@@ -81,7 +81,7 @@ Before finally running GCAM, you will need to update the classpath in your bashr
 
 insert the following line into the file exactly as written (substituting your computing ID and desired directory name into the brackets, of course):
 
-`export CLASSPATH=/home/[YOUR COMPUTING ID]/[YOUR DESIRED DIRECTORY NAME]/libs/jars/*:/home/[YOUR COMPUTING ID AGAIN]/[YOUR DESIRED DIRECTORY NAME AGAIN]/output/modelinterface/ModelInterface.jar`
+`export CLASSPATH=/home/[YOUR COMPUTING ID]/GCAM-core/libs/jars/*:/home/[YOUR COMPUTING ID]/GCAM-core/output/modelinterface/ModelInterface.jar`
 
 ![](https://github.com/jayfuhrman/gcam-hpc-starterpack/blob/master/screengrabs/bashrc_screenshot.PNG)
 
