@@ -1,3 +1,6 @@
+# THIS PAGE HAS BEEN LARGELY SUPERCEEDED BY THE 1.1: COMPILING GCAM CORE MODEL, WHICH PROVIDES STEP-BY-STEP INSTRUCTIONS THAT ARE LARGELY COMBINED HERE IN A SINGLE "MAKESCRIPT". FOLLOW THOSE INSTRUCTIONS FIRST SO THAT POTENTIAL TROUBLESHOOTING CAN BE ISOLATED TO A SPECIFIC STEP.
+
+
 ## Download the GCAM core model (economy) and Hector (climate) 
 
 Because we are installing GCAM on a cluster to enable us to run multiple scenarios at once, running the model isn't as simple as just clicking on an icon, as we can do on a Windows PC. We must first build the code from source and create the input files from scratch with the gcam data system. This page will guide you through how to do this.
