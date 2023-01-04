@@ -76,7 +76,7 @@ If gcam builds from source successfully, but gcamdata runs into an error, you do
 
 GCAM datasystem should now run and populate input/xml with a bunch of .xml files.  
 
-## Set classpath in bashrc file
+## Set classpath in bashrc file (may be a hidden file in Rivanna - and needs to be updated for every version of GCAM you load)
 
 Before finally running GCAM, you will need to update the classpath in your bashrc file with your computing ID and gcam install location so that java won't throw an error when the model tries to call it. Open the bashrc file from the terminal as follows:
 
